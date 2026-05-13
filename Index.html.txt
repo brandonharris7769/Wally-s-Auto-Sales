@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wally’s Auto Sales | Bellefonte, PA</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f5f7fa;
+    color: #222;
+}
+
+/* NAVBAR */
+nav {
+    background: #111;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h1 {
+    color: white;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1503376780353-7e6692767b70') center/cover;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h2 {
+    font-size: 48px;
+}
+
+.hero p {
+    margin: 15px 0;
+    font-size: 18px;
+}
+
+.btn {
+    background: #ff4d00;
+    padding: 12px 25px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+/* SECTION */
+.section {
+    padding: 60px 40px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* INVENTORY */
+.inventory {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+}
+
+.card-content {
+    padding: 15px;
+}
+
+/* FEATURES */
+.features {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.feature {
+    flex: 1;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* CONTACT */
+.contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.contact div {
+    flex: 1;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* MOBILE */
+@media(max-width: 768px) {
+    .hero h2 {
+        font-size: 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+    <h1>Wally’s Auto Sales</h1>
+    <div>
+        <a href="#inventory">Inventory</a>
+        <a href="#why">Why Us</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div>
+        <h2>Drive Away With Confidence</h2>
+        <p>Trusted Used Cars in Bellefonte, PA Since 2013</p>
+        <a href="#inventory" class="btn">Browse Inventory</a>
+    </div>
+</section>
+
+<!-- INVENTORY -->
+<section id="inventory" class="section">
+    <h2>Featured Vehicles</h2>
+    <br>
+
+    <div class="inventory">
+
+        <div class="card">
+            <img src="https://via.placeholder.com/400x250">
+            <div class="card-content">
+                <h3>2018 Honda Accord</h3>
+                <p>$18,500</p>
+                <a class="btn">View Details</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/400x250">
+            <div class="card-content">
+                <h3>2017 BMW 3 Series</h3>
+                <p>$21,900</p>
+                <a class="btn">View Details</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/400x250">
+            <div class="card-content">
+                <h3>2019 Toyota Camry</h3>
+                <p>$19,750</p>
+                <a class="btn">View Details</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- WHY US -->
+<section id="why" class="section">
+    <h2>Why Choose Us</h2>
+    <br>
+
+    <div class="features">
+        <div class="feature">
+            <h3>✔ Trusted Since 2013</h3>
+            <p>Years of reliable service in Bellefonte</p>
+        </div>
+
+        <div class="feature">
+            <h3>✔ Quality Vehicles</h3>
+            <p>Every car inspected and ready to go</p>
+        </div>
+
+        <div class="feature">
+            <h3>✔ Easy Financing</h3>
+            <p>We help you get approved fast</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <br>
+
+    <div class="contact">
+        <div>
+            <p><strong>Address:</strong><br>
+            649 Pleasantview Blvd<br>
+            Bellefonte, PA 16823</p>
+
+            <p><strong>Phone:</strong> Add your number</p>
+            <p><strong>Email:</strong> Add your email</p>
+        </div>
+
+        <div>
+            <iframe 
+            src="https://maps.google.com/maps?q=649%20Pleasantview%20Blvd%20Bellefonte%20PA&t=&z=13&ie=UTF8&iwloc=&output=embed"
+            width="100%" height="250" style="border:0;"></iframe>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Wally’s Auto Sales | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
